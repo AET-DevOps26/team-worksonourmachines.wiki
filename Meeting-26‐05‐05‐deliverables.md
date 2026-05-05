@@ -1,6 +1,6 @@
 # Meeting - Deliverables
 
-04.05, 21.00-23.00
+04.05, 21.00-23.30
 
 Deliverables
 - [x] Project statement @Julian -> review pending
