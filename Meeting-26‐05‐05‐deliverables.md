@@ -5,9 +5,9 @@
 Deliverables
 - [ ] Project statement @Julian
 - [ ] System overview @Julian
+- [ ] UML Use cases @Hrisi
 - [ ] UML Classes @Adi
 - [ ] UML System Overview @Hrisi
-- [ ] UML Use cases @Hrisi
+- [ ] Backlog @Adi
 - [ ] Client Setup @Julian
 - [ ] One Server Setup @Adi
-- [ ] Backlog
