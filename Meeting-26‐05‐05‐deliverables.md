@@ -1,4 +1,4 @@
-# Meeting - Architecture
+# Meeting - Deliverables
 
 04.05, 21.00-22.00
 
