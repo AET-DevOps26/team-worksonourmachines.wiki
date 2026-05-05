@@ -3,8 +3,8 @@
 04.05, 21.00-22.00
 
 Deliverables
-- [ ] Project statement @Julian
-- [ ] System overview @Julian
+- [x] Project statement @Julian -> review pending
+- [x] System overview @Julian
 - [ ] UML Use cases @Hrisi
 - [ ] UML Analysis Object Model @Adi
 - [ ] UML System Overview @Hrisi
@@ -16,5 +16,5 @@ Deliverables
     - Keycloak
     - FastAPI/Orchestrater?
 - [ ] Backlog @Adi
-- [ ] Client Setup @Julian
-- [ ] One Server Setup @Adi
+- [x] Client Setup @Julian -> change revised structure to reflect microservice names, merge it, update the client PR, merge client PR
+- [x] Setup at least one Server Microservice @Adi -> Adi will work on it
