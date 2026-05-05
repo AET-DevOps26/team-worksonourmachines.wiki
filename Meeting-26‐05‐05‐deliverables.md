@@ -15,10 +15,10 @@ Deliverables
     - Client
     - Keycloak
     - FastAPI/Orchestrater?
-- [ ] Backlog @Adi
+- [x] Backlog @Adi -> @Adi make it concise; send it in group and everyone suggest changes
 - [x] Client Setup @Julian -> @Julian change revised structure to reflect microservice names, merge it, update the client PR, merge client PR
-- [x] Setup at least one Server Microservice @Adi -> @Adi will work on it
-
+- [x] Setup one Server Microservice @Adi -> @Adi will work on it (very narrow, implement the one test OpenAPI endpoint) -> create PR
+--> all UML diagrams will be put as PR with JSON and PDF in the `docs/uml` folder
 
 We take some shortcuts
 - Topics need to be adjusted by admins
