@@ -7,6 +7,7 @@
     - on PRs?
 - Do you want to have a summary update in this meeting always?
 - Shall all communication go through Artemis?
+- After merging the PRs, do you still want us to keep the stale branches or can we delete them?
 
 ## Deliverables
 
