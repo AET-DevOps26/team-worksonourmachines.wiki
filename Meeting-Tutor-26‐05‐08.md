@@ -6,6 +6,7 @@
     - meeting notes, are you reading them, ...
     - on PRs?
 - Do you want to have a summary update in this meeting always?
+- Shall all communication go through Artemis?
 
 ## Deliverables
 
