@@ -4,7 +4,7 @@
 
 | Field       | Details |
 |-------------|---------|
-| Date        | TODO    |
+| Date        | 22.05.26    |
 | Time        | 14:00    |
 | Location    | DevOps Lecture Building |
 | Facilitator | TODO    |
@@ -60,4 +60,4 @@ Free-form notes, decisions, links, screenshots.
 ---
 
   
-**Next meeting:** 2026.05.29, 14:00
+**Next meeting:** 29.05.26, 14:00
