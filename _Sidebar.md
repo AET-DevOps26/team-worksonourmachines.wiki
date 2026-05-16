@@ -6,9 +6,9 @@
 - [[Meeting Tutor 26‐05‐22]]
 - [[Meeting Tutor 26‐05‐08]]
 - [[Meeting 26‐05‐05‐deliverables]]
-- [[Meeting 26-05‐04‐architecture]]
+- [[Meeting 26‐05‐04‐architecture]]
 - [[Meeting 26‐04‐29‐projectbrief]]
-- [[Meeting 26-04-27-kickoff]]
+- [[Meeting 26‐04‐27‐kickoff]]
 - _[[Meeting Tutor Template]]_
 
 ## Drafts for Deliverables
