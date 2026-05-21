@@ -34,6 +34,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] Hook up all APIs -> working communication
     - [ ] Deployment
 - [ ] Questions
+- [ ] How can we synchronize better -> how do we prevent needing to do everything on Thursdays
 
 ---
 
