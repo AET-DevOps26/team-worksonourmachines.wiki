@@ -11,10 +11,10 @@
 
 ## Deliverables
 
-Review UML diagrams 
-    -> remove contribute to community and replace with chatting
-    -> component diagram: remove observabilty and swagger; rename frontent to UI; arrows in FE/BFF are fine; one swagger UI for all services is fine; rest looks nice
-    -> class diagram: no change needed; not modeling communication between service is fine as they are "independent"
+Review UML diagrams
+- remove contribute to community and replace with chatting<br/>
+- component diagram: remove observabilty and swagger; rename frontent to UI; arrows in FE/BFF are fine; one swagger UI for all services is fine; rest looks nice<br/>
+- class diagram: no change needed; not modeling communication between service is fine as they are "independent"
 
 ## Project Questions
 
