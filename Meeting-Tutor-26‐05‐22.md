@@ -14,10 +14,10 @@
 
 | Name               | Role/Ownership | Present ✅ / ❌  |
 |--------------------|----------------|----------------|
-| Julian Wilke       | Client Owner   |                |
-| Amritanshu Sikdar  | Server Owner   |                |
-| Hristina Ivanova   | GenAI Lead     |                |
-| Tobias Klingenberg | Tutor          |                |
+| Julian Wilke       | Client Owner   |  ✅             |
+| Amritanshu Sikdar  | Server Owner   |  ✅             |
+| Hristina Ivanova   | GenAI Lead     |  ✅             |
+| Tobias Klingenberg | Tutor          |  ✅             |
 
 ---
 
@@ -29,8 +29,9 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
 - [ ] Next Steps
+    - [ ] Backlog
 - [ ] Questions
-- [ ] **(add any meeting-specific goals here)**
+- [ ] How 
 
 ---
 
@@ -47,7 +48,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟢/🟡 | Local setup, Multi-stage Docker done (mostly already before last one), wiki synced | Backlog, Time -> local setup took longer to improve, missing exact next steps as group | Frontend mocks                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
