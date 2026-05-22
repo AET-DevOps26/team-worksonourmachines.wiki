@@ -54,7 +54,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢/🟡 | wiki synced, npm security (will just continue doing them), local dev setup, multi-stage client Docker done (mostly already done before last meeting) | Backlog, Keycloak, Time -> local setup took longer to improve, missing exact next steps as group | Keycloak integration, Communication with other services, Frontend mocks |
-| Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Amritanshu Sikdar | 🟡 | Mostly readings and self-education on the topic. Couldn't achieve something tangible due to personal constraints.| Mostly administrative burden on the personal side. | Start implementing immediately all of the knowledge gathered in the past week. |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
   
