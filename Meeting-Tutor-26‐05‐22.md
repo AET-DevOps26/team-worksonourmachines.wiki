@@ -55,7 +55,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢/🟡 | wiki synced, npm security (will just continue doing them), local dev setup, multi-stage client Docker done (mostly already done before last meeting) | Backlog, Keycloak, Time -> local setup took longer to improve, missing exact next steps as group | Keycloak integration, Communication with other services, Frontend mocks |
 | Amritanshu Sikdar | 🟡 | Mostly readings and self-education on the topic. Couldn't achieve something tangible due to personal constraints.| Mostly administrative burden on the personal side. | Start implementing immediately all of the knowledge gathered in the past week. |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢/🟡 | update umls since our last meeting, setup things (Dockerfile, tsp etc.) for GenAI component| Less knowledge about how whole setup works -> need to spend more time understanding the full picture | endpoint auto-generate, setup the local model, start implementation |
 
   
   
