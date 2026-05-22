@@ -29,12 +29,11 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
 - [ ] Next Steps
-    - [ ] Backlog
-    - [ ] Keycloak
-    - [ ] Hook up all APIs -> working communication
-    - [ ] Deployment
-    - [ ] Which reverse proxy
-    - [ ] Containerization
+    - [ ] Backlog -> @Adi is creating it at WE
+    - [ ] Keycloak -> @Adi is setting it up at WE
+    - [ ] Hook up all APIs -> working communication -> @everyone
+    - [ ] Deployment -> we will see whether to do it starting next week or after next meeting
+    - [ ] Which reverse proxy -> @Julian is choosing one for the dev setup; Prod is done later on for K8s
 - [ ] Questions
 - [ ] How can we synchronize better -> how do we prevent needing to do everything on Thursdays
 - [ ] How do we resolve dependabot updates
