@@ -37,6 +37,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] Containerization
 - [ ] Questions
 - [ ] How can we synchronize better -> how do we prevent needing to do everything on Thursdays
+- [ ] How do we resolve dependabot updates
 
 ---
 
