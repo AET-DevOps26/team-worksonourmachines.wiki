@@ -32,7 +32,13 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] Backlog -> @Adi is creating it at WE
     - [ ] Keycloak -> @Adi is setting it up at WE
     - [ ] Hook up all APIs -> working communication -> @everyone
+         - auto generate server via api npm commands from spec -> hook it up to the generate command
+         - connect your API controllers to the auto generated code
     - [ ] CI deployment -> @Hrisi is starting
+         - code quality checks: lint, (format; should be in lint), test
+         - Rancher K8 deployment -> K8 configs -> PoC to run the apps on AET infra
+         - how to deal with secrets
+         - document what you have learned in the wiki
     - [ ] Deployment -> we will see whether to do it starting next week or after next meeting
     - [ ] Which reverse proxy -> @Julian is choosing one for the dev setup; Prod is done later on for K8s
 - [ ] Questions
