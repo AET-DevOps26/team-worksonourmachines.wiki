@@ -14,4 +14,4 @@
 ## Drafts for Deliverables
 
 - [[System overview]]
-- [[How we store secrets]]
+- [[How we handle secrets]]
