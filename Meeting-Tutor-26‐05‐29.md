@@ -14,10 +14,10 @@
 
 | Name               | Role/Ownership | Present ✅ / ❌  |
 |--------------------|----------------|----------------|
-| Julian Wilke       | Client Owner   |                |
-| Amritanshu Sikdar  | Server Owner   |                |
-| Hristina Ivanova   | GenAI Lead     |                |
-| Tobias Klingenberg | Tutor          |                |
+| Julian Wilke       | Client Owner   | ✅               |
+| Amritanshu Sikdar  | Server Owner   | ✅               |
+| Hristina Ivanova   | GenAI Lead     | ❌               |
+| Tobias Klingenberg | Tutor          | ✅               |
 
 ---
 
@@ -47,7 +47,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟡 | NPM updates; pause as planned for others to catch up; but also blocked | completely blocked by missing keycloak and API communications | as last meeting (keycloak, API communication; after both starting with first UI mocks) |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
@@ -60,4 +60,4 @@ Free-form notes, decisions, links, screenshots.
 ---
 
   
-**Next meeting:** YYYY.MM.DD, 14:00
+**Next meeting:** 05.06.2026, 14:00
