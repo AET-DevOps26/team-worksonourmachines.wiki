@@ -56,6 +56,8 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
   
 From Amritanshu: Realised that the client-side development doesn't have to be blocked completely because of Keycloak. Things like designing the frontend, creating the scaffolds without API calls and other routing related stuff can definitely be done regardless. Anyway, not relevant anymore since Keycloak is now implemented into the project.
 
+From Hristina: I have a presentation today from my practical course and won't be able to attend the lecture and the meeting. Also couldn't attend the K8s workshop sadly. As typically the prof gives us a deadline in the end of each lecture, we might need to adjust the next TODOs according to that.
+
 ---
 
   
