@@ -31,7 +31,9 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Next Steps
 - [ ] Questions
   - [ ] Can we somehow clarify more exactly what is needed for the K8s deployment? The artemis discussion was unclear to me... (Hristina)
-- [ ] **(add any meeting-specific goals here)**
+- [ ] Miscellaneous
+  - [ ] Let's remove the "on PR" in the CI
+  - [ ] Communication: when ill/not able to do what was said -> write so others can plan
 
 ---
 
