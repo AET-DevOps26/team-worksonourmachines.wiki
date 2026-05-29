@@ -48,14 +48,14 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟡 | NPM updates; pause as planned for others to catch up; but also blocked | completely blocked by missing keycloak and API communications | as last meeting (keycloak, API communication; after both starting with first UI mocks) |
-| Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Amritanshu Sikdar | 🟢 | Keycloak implemented; Backlog created; Keycloak demo created; Postgres now uses `docker-compose`; Added persisted dummy data for initial working | Administrative issues blocking up my time | Start implementing the actual server with all the defined API Spec |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
   
   
 🗒️ Notes  
   
-Free-form notes, decisions, links, screenshots.
+From Amritanshu: Realised that the client-side development doesn't have to be blocked completely because of Keycloak. Things like designing the frontend, creating the scaffolds without API calls and other routing related stuff can definitely be done regardless. Anyway, not relevant anymore since Keycloak is now implemented into the project.
 
 ---
 
