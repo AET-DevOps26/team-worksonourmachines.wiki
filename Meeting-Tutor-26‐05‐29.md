@@ -30,6 +30,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Status Updates
 - [ ] Next Steps
 - [ ] Questions
+  - [ ] Can we somehow clarify more exactly what is needed for the K8s deployment? The artemis discussion was unclear to me... (Hristina)
 - [ ] **(add any meeting-specific goals here)**
 
 ---
