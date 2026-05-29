@@ -29,8 +29,10 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
 - [ ] Next Steps
+  - [ ] Azure Setup: Terraform to create one VM on Azure, Ansible to create an application user and install Docker (both from local computer); docker compose drauf laufen lassen (Azure and K8 are independent)
+  - [ ] K8s Setup: deploy to Rancher
 - [ ] Questions
-  - [ ] Can we somehow clarify more exactly what is needed for the K8s deployment? The artemis discussion was unclear to me... (Hristina)
+  - [ ] Can we somehow clarify more exactly what is needed for the K8s deployment? The Artemis discussion was unclear to me... (Hristina) -> Artemis discussion was not for K8 but for Azure
 - [ ] Miscellaneous
   - [ ] Let's remove the "on PR" in the CI
   - [ ] Communication: when ill/not able to do what was said -> write so others can plan
