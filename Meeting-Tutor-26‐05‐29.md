@@ -49,8 +49,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟡 | NPM updates; pause as planned for others to catch up; but also blocked | completely blocked by missing keycloak and API communications | as last meeting (keycloak, API communication; after both starting with first UI mocks) |
 | Amritanshu Sikdar | 🟢 | Keycloak implemented; Backlog created; Keycloak demo created; Postgres now uses `docker-compose`; Added persisted dummy data for initial working | Administrative issues blocking up my time | Start implementing the actual server with all the defined API Spec |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
-
+| Hristina Ivanova  | 🟢 | add auto-generated endpoint for AI, add code quality checks for AI component, add ci pipeline | None                  | Look into K8s/ rancher TODOs, try setting up the local model with ollama |
   
   
 🗒️ Notes  
