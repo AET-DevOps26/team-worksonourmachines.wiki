@@ -4,7 +4,7 @@
 
 | Field       | Details |
 |-------------|---------|
-| Date        | TODO    |
+| Date        | XX.0X.26    |
 | Time        | 14:00    |
 | Location    | DevOps Lecture Building |
 | Facilitator | TODO    |
@@ -14,10 +14,10 @@
 
 | Name               | Role/Ownership | Present ✅ / ❌  |
 |--------------------|----------------|----------------|
-| Julian Wilke       | Client Owner   |                |
-| Amritanshu Sikdar  | Server Owner   |                |
-| Hristina Ivanova   | GenAI Lead     |                |
-| Tobias Klingenberg | Tutor          |                |
+| Julian Wilke       | Client Owner   |   ✅             |
+| Amritanshu Sikdar  | Server Owner   |     ✅           |
+| Hristina Ivanova   | GenAI Lead     |       ✅         |
+| Tobias Klingenberg | Tutor          |         ✅       |
 
 ---
 
@@ -60,4 +60,4 @@ Free-form notes, decisions, links, screenshots.
 ---
 
   
-**Next meeting:** YYYY.MM.DD, 14:00
+**Next meeting:** XX.0X.2026, 14:00
