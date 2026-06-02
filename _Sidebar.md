@@ -2,7 +2,9 @@
 
 ## Meetings
 
-- [[Meeting Tutor 26‐05‐29]]
+- [[Meeting Tutor 26‐06‐19]]
+- [[Meeting Tutor 26‐06‐12]]
+- [[Meeting Tutor 26‐06‐05]]
 - [[Meeting Tutor 26‐05‐29]]
 - [[Meeting Tutor 26‐05‐22]]
 - [[Meeting Tutor 26‐05‐08]]
