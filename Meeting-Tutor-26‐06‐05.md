@@ -30,7 +30,13 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Status Updates
 - [ ] Next Steps
 - [ ] Questions
-- [ ] **(add any meeting-specific goals here)**
+    - [ ] comments
+    - [ ] how to connect PR best to issue
+- [ ] Finish of epic 1
+    - Define shared ID, timestamp, pagination, filtering, and error response conventions.
+    - Add baseline health checks and request logging for all server microservices.
+    - Add local test data seed setup for students, tutors, modules, topics, and communication entities.
+
 
 ---
 
@@ -47,7 +53,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟢 | backlog, reverse-proxy, keycloak, documentation, CI | None                  | UI                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢 | Set up ollama locally with a chat endpoint, k8s deployment is set up locally, pods run locally | Waiting for rancher to be available so that I can create the PR | Continue with Helm/Rancher deployment and including it in the pipeline, continue with issues from epic 5 |
 
