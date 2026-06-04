@@ -49,7 +49,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢 | Set up ollama locally with a chat endpoint, k8s deployment is set up locally, pods run locally | Waiting for rancher to be available so that I can create the PR | Continue with Helm/Rancher deployment and including it in the pipeline, continue with issues from epic 5 |
 
   
   
