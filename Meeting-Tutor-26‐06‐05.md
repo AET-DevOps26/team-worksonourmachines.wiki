@@ -34,7 +34,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] Put k8 on Rancher @Hrisi
 - [ ] Questions
     - [ ] comments -> mostly only the non obvious functions and critical sections
-    - [ ] how to connect PR best to issue
+    - [ ] how to connect PR best to issue -> @Adi is checking auto connection
 - [ ] Finish of epic 1
     - Define shared ID, timestamp, pagination, filtering, and error response conventions.
     - Add baseline health checks and request logging for all server microservices.
