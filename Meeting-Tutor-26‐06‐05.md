@@ -54,7 +54,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢 | backlog, reverse-proxy, keycloak (WIP), documentation, CI | keycloak new approach with open-id | finish keycloak, UI                            |
-| Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Amritanshu Sikdar | 🟢 | Keycloak up and running with a local working setup. | PR Review took a bit too longer than expected. Maybe future reviews could include a code change suggestion. | API-driven development as mentioned in the lecture today. Refine the backlog. |
 | Hristina Ivanova  | 🟢 | Set up ollama locally with a chat endpoint, k8s deployment is set up locally, pods run locally | Waiting for rancher to be available so that I can create the PR | Continue with Helm/Rancher deployment and including it in the pipeline, continue with issues from epic 5 |
 
   
