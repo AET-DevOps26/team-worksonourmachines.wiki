@@ -29,8 +29,11 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
 - [ ] Next Steps
+    - [ ] Azure Setup: Terraform to create one VM on Azure, Ansible to create an application user and install Docker (both from local computer); docker compose drauf laufen lassen (Azure and K8 are independent) @Adi
+    - [ ] Fill in the issues for first 3 epics @Adi
+    - [ ] Put k8 on Rancher @Hrisi
 - [ ] Questions
-    - [ ] comments
+    - [ ] comments -> mostly only the non obvious functions and critical sections
     - [ ] how to connect PR best to issue
 - [ ] Finish of epic 1
     - Define shared ID, timestamp, pagination, filtering, and error response conventions.
