@@ -28,9 +28,15 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
+- [ ] Info: Julian won't participate in next weeks meeting
+- [ ] Next Steps from lasts meeting (I - Julian - would like to introduce this category)
+     - [ ] Azure Setup: Terraform to create one VM on Azure, Ansible to create an application user and install Docker (both from local computer); docker compose drauf laufen lassen (Azure and K8 are independent) @Adi
+     - [ ] Fill in the issues for first 3 epics @Adi
+     - [ ] Put k8 on Rancher @Hrisi
 - [ ] Next Steps
+    - [ ] meeting to align on marketplace APIs
 - [ ] Questions
-- [ ] **(add any meeting-specific goals here)**
+    - [ ] How do we get PR review times down?
 
 ---
 
@@ -47,7 +53,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟢/🟡 | make api docker bugfix; keycloak cli import merged; keycloak hardening; dependency-cruiser & knip | Very long PR review times | Frontend shad/cn, marketplace |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡| Set up LMStudio, Logging for AI | Need some help with Rancher for the K8s deployment | Finish K8s deployment on WE, continue with issues for AI|
 
