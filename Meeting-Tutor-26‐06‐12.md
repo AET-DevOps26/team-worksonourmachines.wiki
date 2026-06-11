@@ -49,7 +49,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢/🟡| Set up LMStudio, Logging for AI | Need some help with Rancher for the K8s deployment | Finish K8s deployment on WE, continue with issues for AI|
 
   
   
