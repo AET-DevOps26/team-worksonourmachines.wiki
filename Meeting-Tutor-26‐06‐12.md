@@ -37,6 +37,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] meeting to align on marketplace APIs
 - [ ] Questions
     - [ ] How do we get PR review times down?
+    - [ ] Can we get the lg-... key for Logos
 
 ---
 
