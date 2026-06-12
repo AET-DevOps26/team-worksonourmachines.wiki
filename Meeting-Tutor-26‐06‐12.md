@@ -55,14 +55,16 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢/🟡 | make api docker bugfix; keycloak cli import merged; keycloak hardening; dependency-cruiser & knip | Very long PR review times | Frontend shad/cn, marketplace |
-| Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Amritanshu Sikdar | 🟢 | Azure VM Setup is now up and running. | Which regions are usable? Which exact resources are usable? | Clean up the codebase -> Create PR. Add documentation with exact commands and steps to run it / shut it down. |
 | Hristina Ivanova  | 🟢/🟡| Set up LMStudio, Logging for AI | Need some help with Rancher for the K8s deployment | Finish K8s deployment on WE, continue with issues for AI|
 
   
   
-🗒️ Notes  
-  
-Free-form notes, decisions, links, screenshots.
+🗒️ Notes
+
+From Amritanshu:
+- It would be nice if we keep the communication related to an issue / PR, WITHIN the respective the issue / PR. Artemis has no way of linking comments made on Artemis, so it's almost impossible to track the communication.
+- Regarding PR reviews: Even when I had a XXL PR (hundreds of lines, heck even thousand+), the review took very very long. Now another PR from @Julian being 1200+ lines of changes, is a huge hassle to go through in details and it gravely affects review quality. Review Speed vs. Review Depth / Quality trade-off.
 
 ---
 
