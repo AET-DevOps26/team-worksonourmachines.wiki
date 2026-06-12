@@ -38,6 +38,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Questions
     - [ ] How do we get PR review times down?
     - [ ] Can we get the lg-... key for Logos
+    - [ ] LM studio dependency -> is this a problem? Should we have a local running one in a container as backup for easy setup? How in Azure?
 
 ---
 
