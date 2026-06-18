@@ -34,7 +34,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
      - [ ] Fill in the issues for first 3 epics @Adi
      - [ ] Put k8 on Rancher @Hrisi
 - [ ] Next Steps
-    - [ ] meeting to align on marketplace APIs
+    - [ ] meeting to align on marketplace APIs -> postponed one week after next meeting
 - [ ] Questions
     - [ ] How do we get PR review times down?
     - [ ] Can we get the lg-... key for Logos
