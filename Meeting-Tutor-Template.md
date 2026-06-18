@@ -7,7 +7,6 @@
 | Date        | XX.0X.26    |
 | Time        | 14:00    |
 | Location    | DevOps Lecture Building |
-| Facilitator | TODO    |
 | Note-taker  | Julian Wilke |
 
 ### Attendance
@@ -28,6 +27,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
+- [ ] Next Steps from previous meeting
 - [ ] Next Steps
 - [ ] Questions
 - [ ] **(add any meeting-specific goals here)**
