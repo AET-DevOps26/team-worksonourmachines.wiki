@@ -30,6 +30,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Status Updates
 - [ ] Next Steps
 - [ ] Questions
+    - [ ] Please discuss how to handle secrets in Azure, K8 (and locally) -> in K8 storing them in values might expose them to the others (Julian)
 - [ ] **(add any meeting-specific goals here)**
 
 ---
@@ -47,7 +48,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke      | 🟢/🟡 | PRs got merged, shad/cn initialized, Wireframe suggestion                          | needed to resolve some Podman issues (can't handle nested env statements)                  | Epic 3 -> UI for marketplace                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
