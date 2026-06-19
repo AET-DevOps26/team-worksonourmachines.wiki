@@ -31,6 +31,8 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Next Steps
 - [ ] Questions
     - [ ] Please discuss how to handle secrets in Azure, K8 (and locally) -> in K8 storing them in values might expose them to the others (Julian)
+    - [ ] Do we investigate the pipeline time?
+    - [ ] How do we fill the Marketplace data and who is responsible?
 - [ ] **(add any meeting-specific goals here)**
 
 ---
@@ -50,7 +52,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke      | 🟢/🟡 | PRs got merged, shad/cn initialized, Wireframe suggestion                          | needed to resolve some Podman issues (can't handle nested env statements)                  | Epic 3 -> UI for marketplace                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢/🟡 | LLM Pr got merged, Rancher deployment works now | Pipeline takes almost 20 minutes to run | Continue with LLM issues |
 
   
   
