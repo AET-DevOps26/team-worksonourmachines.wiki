@@ -51,7 +51,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke      | 🟢/🟡 | PRs got merged, shad/cn initialized, Wireframe suggestion                          | needed to resolve some Podman issues (can't handle nested env statements)                  | Epic 3 -> UI for marketplace                            |
-| Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Amritanshu Sikdar | 🟢/🟡 | Reviewed jumbo PRs, finalized Azure PR | Mostly manageable                  | Need to start server implementation and the EPICs                            |
 | Hristina Ivanova  | 🟢/🟡 | LLM Pr got merged, Rancher deployment works now | Pipeline takes almost 20 minutes to run | Continue with LLM issues |
 
   
