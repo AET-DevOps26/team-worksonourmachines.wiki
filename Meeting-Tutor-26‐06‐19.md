@@ -30,9 +30,9 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Status Updates
 - [ ] Next Steps
 - [ ] Questions
-    - [ ] Please discuss how to handle secrets in Azure, K8 (and locally) -> in K8 storing them in values might expose them to the others (Julian)
-    - [ ] Do we investigate the pipeline time?
-    - [ ] How do we fill the Marketplace data and who is responsible?
+    - [ ] Please discuss how to handle secrets in Azure, K8 (and locally) -> in K8 storing them in values might expose them to the others (Julian) -> K8s secrets, on the vm,
+    - [ ] Do we investigate the pipeline time? -> It shouldnt run for this long, so we should look at it together in our next meeting
+    - [ ] How do we fill the Marketplace data and who is responsible? -> fill out type spec for the data
 - [ ] **(add any meeting-specific goals here)**
 
 ---
