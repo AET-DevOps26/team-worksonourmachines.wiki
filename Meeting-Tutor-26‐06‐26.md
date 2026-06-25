@@ -43,7 +43,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] deadline
     - [ ] current state, especially grade wise and the evaluation from @Tobias
     - [ ] which further features needed for 1.0 grade
-- [ ] **(add any meeting-specific goals here)**
+- [ ] Let's check, that the project is up to date and also the board
 
 ---
 
