@@ -27,9 +27,22 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
-- [ ] Next Steps from previous meeting
+- [ ] Next Steps from previous meetings (there were none in last; those below are 1month+ in next steps)
+    - [ ] Server backlog @Adi
+    - [ ] Azure @Adi
+    - [ ] Observability @Adi
+    - [ ] K8 @Hrisi -> merge ready
 - [ ] Next Steps
+    - [ ] K8 merging
+    - [ ] Azure
+    - [ ] define APIs
+    - [ ] Observability
+    - [ ] "long term goal": in 2-3 (tbd) weeks, we need to have all flows ready implemented
 - [ ] Questions
+    - [ ] Just wild idea: I (Julian) would love to have some time to look into stuff like feature branch K8 deployments, if the infra supports this (ressource wise, certs for subsubdomains)
+    - [ ] deadline
+    - [ ] current state, especially grade wise and the evaluation from @Tobias
+    - [ ] which further features needed for 1.0 grade
 - [ ] **(add any meeting-specific goals here)**
 
 ---
@@ -47,7 +60,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟢 | wireframe, keycloak merged, PRs reviewed, big API day | 🟡/🔴 Thinking about the next weeks and that there is still much to do; very different time efforts (which can be equalized later if we decide to with a "hackathon" like asked before) | Client flows (epic 3), (Mock backend; depending on backend speed) |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
