@@ -43,7 +43,10 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] deadline
     - [ ] current state, especially grade wise and the evaluation from @Tobias
     - [ ] which further features needed for 1.0 grade
-- [ ] Let's check, that the project is up to date and also the board
+- [ ] Various
+    - [ ] Let's check, that the project is up to date and also the board
+    - [ ] Make sure, the epics are done or move the tickets from the epics
+    - [ ] overall Documentation in separate md files
 
 ---
 
