@@ -43,6 +43,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] deadline
     - [ ] current state, especially grade wise and the evaluation from @Tobias
     - [ ] which further features needed for 1.0 grade
+    - [ ] connected to the further features question, what is expected for the documentation
 - [ ] Various
     - [ ] Let's check, that the project is up to date and also the board
     - [ ] Make sure, the epics are done or move the tickets from the epics
@@ -65,7 +66,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢 | wireframe, keycloak merged, PRs reviewed, big API day | 🟡/🔴 Thinking about the next weeks and that there is still much to do; very different time efforts (which can be equalized later if we decide to with a "hackathon" like asked before) | Client flows (epic 3), (Mock backend; depending on backend speed) |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢 | K8s PR ready to be merged, pipeline seems to be fixed | - | Continue with implementing AI component |
 
   
   
