@@ -41,7 +41,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Questions
     - [ ] Just wild idea: I (Julian) would love to have some time to look into stuff like feature branch K8 deployments, if the infra supports this (ressource wise, certs for subsubdomains)
     - [ ] deadline
-    - [ ] current state, especially grade wise and the evaluation from @Tobias
+    - [ ] current state, especially grade wise and the evaluation from @Tobias -> will we know our intermediate grades?
     - [ ] which further features needed for 1.0 grade
     - [ ] connected to the further features question, what is expected for the documentation
 - [ ] Various
