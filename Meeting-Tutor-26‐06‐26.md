@@ -39,6 +39,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] Observability
     - [ ] Security @everyone in their part
     - [ ] "long term goal": in 2-3 (tbd) weeks, we need to have all flows ready implemented -> ASAP 31.7
+    - [ ] Swagger UI @Julian
 - [ ] Questions
     - [ ] Just wild idea: I (Julian) would love to have some time to look into stuff like feature branch K8 deployments, if the infra supports this (ressource wise, certs for subsubdomains)
     - [ ] deadline
