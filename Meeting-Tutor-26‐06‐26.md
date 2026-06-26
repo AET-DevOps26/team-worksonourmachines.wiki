@@ -65,7 +65,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢 | wireframe, keycloak merged, PRs reviewed, big API day | 🟡/🔴 Thinking about the next weeks and that there is still much to do; very different time efforts (which can be equalized later if we decide to with a "hackathon" like asked before) | Client flows (epic 3), (Mock backend; depending on backend speed) |
-| Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Amritanshu Sikdar | 🟡/🔴 | Mostly reviews | Didn't have the capacity this week to do much | Planning on using this weekend for the hackathon style coding and to hopefully go onto maintenance mode |
 | Hristina Ivanova  | 🟢 | K8s PR ready to be merged, pipeline seems to be fixed | - | Continue with implementing AI component |
 
   
