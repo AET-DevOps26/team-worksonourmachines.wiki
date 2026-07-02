@@ -28,6 +28,16 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
 - [ ] Next Steps from previous meeting
+    - [x] K8 merging @hrisi
+    - [ ] Azure @adi
+    - [x] define APIs
+    - [ ] Observability @adi
+    - [ ] Security @everyone in their part
+        - [x] Julian
+        - [ ] Adi
+        - [ ] Hrisi
+    - [ ] "long term goal": in 2-3 (tbd) weeks, we need to have all flows ready implemented -> ASAP ~31.7~ **17.7.**
+    - [x] Swagger UI @Julian
 - [ ] Next Steps
 - [ ] Questions
 - [ ] **(add any meeting-specific goals here)**
@@ -47,7 +57,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | my progress 🟢 overall 🟡/🔴 | merged shad/cn + app shell; opened + merged: student UI, mock server, modules UI, apis; opened: security, api-ui, tutors UI | A lot of time for the project (mind. 2h/day + WE)                 | marketplace UI, chat UI                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
