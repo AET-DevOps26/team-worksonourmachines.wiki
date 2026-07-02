@@ -38,6 +38,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
         - [ ] Hrisi
     - [ ] "long term goal": in 2-3 (tbd) weeks, we need to have all flows ready implemented -> ASAP ~31.7~ **17.7.**
     - [x] Swagger UI @Julian
+    - [ ] PoC AI flow
 - [ ] Next Steps
 - [ ] Questions
 - [ ] **(add any meeting-specific goals here)**
