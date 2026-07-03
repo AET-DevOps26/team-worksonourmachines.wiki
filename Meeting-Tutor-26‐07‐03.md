@@ -39,7 +39,16 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [ ] "long term goal": in 2-3 (tbd) weeks, we need to have all flows ready implemented -> ASAP ~31.7~ **17.7.**
     - [x] Swagger UI @Julian
     - [ ] PoC AI flow -> we need to align on this in todays meeting I think.
-- [ ] Next Steps
+- [ ] Next Steps (Deadline PR created 07. EoD)
+    - [ ] Observability
+    - [ ] Servers + DB
+    - [ ] Azure Merging
+    - [ ] AI PoC: Rewrite Readme
+    - [ ] AI impl: UML change, API addition, Python controller incl. data fetching, Prompt
+    - [ ] Documentation: is everything documented
+    - [ ] Tests: Unit testing (Integration testing in next meeting)
+    - [ ] marketplace UI
+    - [ ] Chat UI
 - [ ] Questions
 - [ ] **(add any meeting-specific goals here)**
 
