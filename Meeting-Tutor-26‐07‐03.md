@@ -60,7 +60,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | my progress 🟢 overall 🟡/🔴 | merged shad/cn + app shell; opened + merged: student UI, mock server, modules UI, apis; opened: security, api-ui, tutors UI; much PR review | A lot of time for the project (mind. 2h/day + WE)                 | marketplace UI, chat UI                            |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟡 | AI  POC | IMO we fail to prioritize tasks for finishing the project, and focus first on extra nice tasks, leading to the team not moving forward with anything and spending extra time. This also conflicts with my personal way of work.  | finish with the AI component, add tests |
 
   
   
