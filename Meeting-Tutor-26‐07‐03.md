@@ -67,6 +67,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 🗒️ Notes  
   
 Free-form notes, decisions, links, screenshots.
+Hristina: Already spending 10+ hours a week on this subject (more than I even spend on a practical), This course is not my first priority, neither is having a 1.0. I am not able to keep up with all of the extra tasks as of right now and would like to discuss this further, for how we proceed in the next 2 weeks, as we all have differing goals and views for this.
 
 ---
 
