@@ -29,7 +29,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 - [ ] Status Updates
 - [ ] Next Steps from previous meeting
     - [x] K8 merging @hrisi
-    - [ ] Azure @adi
+    - [x] Azure @adi
     - [x] define APIs
     - [ ] Observability @adi
     - [ ] Security @everyone in their part
