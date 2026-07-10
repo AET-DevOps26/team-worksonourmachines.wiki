@@ -27,7 +27,16 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
 
 - [ ] Intro Weekly Meetings
 - [ ] Status Updates
-- [ ] Next Steps from previous meeting
+- [ ] Next Steps from previous meeting (Deadline PR created 07. EoD)
+    - [ ] Observability
+    - [ ] Servers + DB
+    - [x] Azure Merging
+    - [x] AI PoC: Rewrite Readme
+    - [ ] AI impl: UML change, API addition, Python controller incl. data fetching, Prompt
+    - [ ] Documentation: is everything documented
+    - [ ] Tests: Unit testing (Integration testing in next meeting)
+    - [x] marketplace UI
+    - [x] Chat UI
 - [ ] Next Steps
 - [ ] Questions
 - [ ] **(add any meeting-specific goals here)**
@@ -47,7 +56,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟢 overall: 🟡/🔴 | merged all open PRs (security, tutors), bugfixing (.venv install, typo in make), UI for chats, marketplace and search | I can't deal with our app missing so many parts |                             |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
