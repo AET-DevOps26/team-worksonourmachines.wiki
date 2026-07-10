@@ -58,7 +58,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢 overall: 🟡/🔴 | merged all open PRs (security, tutors), bugfixing (.venv install, typo in make), UI for chats, marketplace and search | I can't deal with our app missing so many parts |                             |
-| Amritanshu Sikdar | 🟢/ | Everything implemented, but queued right now. Integrating it is taking some time. | Long PR reviews and scope of PR misaligned | Try to break the system ◡̈ |
+| Amritanshu Sikdar | 🟢 | Everything implemented, but queued right now. Integrating it is taking some time. | Long PR reviews and scope of PR misaligned | Try to break the system ◡̈ |
 | Hristina Ivanova  | 🟢 | define AI API, implement the AI prompt etc, added some retry behavious, merged documentation PR | None                  | Merge all prs that are left, finish up project - UML change  |
 
   
