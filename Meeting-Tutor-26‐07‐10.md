@@ -39,6 +39,7 @@ What we want to accomplish in this meeting. Keep it to 2–4 concrete items.
     - [x] Chat UI
 - [ ] Next Steps
 - [ ] Questions
+    - let's agree on oral exam timing
 - [ ] **(add any meeting-specific goals here)**
 
 ---
@@ -58,7 +59,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢 overall: 🟡/🔴 | merged all open PRs (security, tutors), bugfixing (.venv install, typo in make), UI for chats, marketplace and search | I can't deal with our app missing so many parts |                             |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢 | define AI API, implement the AI prompt etc, added some retry behavious, merged documentation PR | None                  | Merge all prs that are left, finish up project - UML change  |
 
   
   
