@@ -49,7 +49,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
 | Julian Wilke       | 🟢/🟡 | security, mock-server delete, ensure local setup works, fix live chatting and tutor approvals, small UI improvements | Keycloak cli ignores ids -> need custom seed data python script | slides |
 | Amritanshu Sikdar | 🟢 | Everything done and implemented                          | CPU Memory Storage limitations on the cluster, made it tricky but still doable | Polishing the app |
-| Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Hristina Ivanova  | 🟢 | All tasks done - docs, ai, integration of ai with ui and server, bugfixes... | - | last fixes in UML |
 
   
   
