@@ -47,7 +47,7 @@ Each team fills in one row. Keep entries concise — bullet points are fine.
 
 | Team              | Overall  | Progress (since last meeting) | Challenges / Problems | Next Steps (until next meeting) |
 |-------------------|----------|-------------------------------|-----------------------|---------------------------------|
-| Julian Wilke       | 🟢/🟡/🔴 | None                          | None                  | None                            |
+| Julian Wilke       | 🟢/🟡 | security, mock-server delete, ensure local setup works, fix live chatting and tutor approvals, small UI improvements | Keycloak cli ignores ids -> need custom seed data python script | slides |
 | Amritanshu Sikdar | 🟢/🟡/🔴 | None                          | None                  | None                            |
 | Hristina Ivanova  | 🟢/🟡/🔴 | None                          | None                  | None                            |
 
